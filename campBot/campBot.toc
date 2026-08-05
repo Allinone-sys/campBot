@@ -1,0 +1,6 @@
+## Interface: 11200
+## Title: campBot By Allinone
+## Author: Allinone
+## Version: 8.0.8
+
+campBot.lua
